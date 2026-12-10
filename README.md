@@ -1,6 +1,6 @@
 # kiramc-mod · KiraAI 我的世界桥接模组
 
-> 🧠 **运行框架：**[KiraAI](https://github.com/xxynet/KiraAI) —— 本插件运行在 KiraAI 框架上，先装框架再装本插件。
+> 🧠 **运行框架：**[KiraAI](https://github.com/xxynet/KiraAI) —— 本模组配合 KiraAI 的 naihu_minecraft 插件使用；先装框架与插件，再装本模组。
 
 
 把 KiraAI 的「我的世界连接器」插件接进 Minecraft 客户端的配套模组：
